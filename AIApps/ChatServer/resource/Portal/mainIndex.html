@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人空间</title>
+    <style>
+        :root {
+            --primary-color: #4a90e2;
+            --bg-color: #f4f7f6;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: var(--bg-color);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            text-align: center;
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            margin-bottom: 2rem;
+            color: #2c3e50;
+        }
+
+        .btn-group {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .btn {
+            padding: 1rem;
+            font-size: 1.1rem;
+            text-decoration: none;
+            color: white;
+            border-radius: 10px;
+            transition: transform 0.2s;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .btn-blog {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+        }
+
+        .btn-photo {
+            background: linear-gradient(135deg, #ff9a9e, #fecfef);
+            color: #555;
+        }
+
+        .btn-ai {
+            background: linear-gradient(135deg, #4facfe, #00f2fe);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>秋刀鱼的空间</h1>
+        <div class="btn-group">
+            <a href="/blog" class="btn btn-blog">📝 个人博客</a>
+            <a href="/gallery" class="btn btn-photo">📷 摄影集</a>
+            <a href="/entry" class="btn btn-ai">🤖 航运AI数据服务平台</a>
+        </div>
+    </div>
+</body>
+
+</html>
