@@ -1,3 +1,0 @@
-/root/httpserver_vsersion2/build/CMakeFiles/http_server.dir
-/root/httpserver_vsersion2/build/CMakeFiles/edit_cache.dir
-/root/httpserver_vsersion2/build/CMakeFiles/rebuild_cache.dir
